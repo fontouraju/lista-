@@ -1,0 +1,47 @@
+
+body {
+    background-color: #a5a5a5;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin: 0;
+}
+
+div {
+    background-color: #F5F5F5;
+    width: 400px;
+    padding: 35px;
+    border-radius: 12px;
+    display: flex;
+    align-items: center;
+    flex-direction: column;
+}
+
+h1 {
+    color: #002c42;
+    font-size: 28px;
+    margin-bottom: 25px;
+}
+
+form {
+    display: flex;
+    gap: 10px;
+    width: 100%;
+}
+
+input {
+    padding: 12px;
+}
+
+button {
+    background-color:#005885;
+    color: white;
+    border: none;
+    border-radius: 6px;
+    padding: 12px 16px;
+    cursor: pointer;
+}
+
+button:hover {
+    background-color: #002c42;
+}

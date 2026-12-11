@@ -45,3 +45,86 @@ button {
 button:hover {
     background-color: #002c42;
 }
+ul {
+    width: 100%;
+    list-style: none;
+    padding: 0;
+    margin-top: 20px;
+}
+
+li {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 10px;
+    background-color: #E8E8E8;
+    padding: 10px;
+    margin-bottom: 10px;
+    border-radius: 5px;
+}
+li {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 10px;
+    background-color: #E8E8E8;
+    padding: 10px;
+    margin-bottom: 10px;
+    border-radius: 5px;
+}
+
+li span {
+    flex: 1;
+}
+
+li button {
+    background-color: #C94C4C;
+    color: white;
+    border: none;
+    padding: 8px;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+.concluida {
+    text-decoration: line-through;
+    color: gray;
+}
+
+@media (max-width: 600px) {
+
+    div {
+        width: 90%;
+        padding: 20px;
+    }
+
+    h1 {
+        font-size: 24px;
+    }
+
+    form {
+        gap: 5px;
+    }
+
+    input {
+        width: 100%;
+        min-width: 0;
+    }
+
+    button {
+        padding: 10px;
+    }
+
+    li {
+        width: 100%;
+    }
+    form input {
+    flex: 1;
+    min-width: 0;
+}
+
+li input {
+    width: auto;
+}
+
+}
